@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+0365f0ea2b341a3bec6a27eee54b26d75fe5347d01e1ee411b55fdaed206e2df  sc_rhythm_recommended_win_lin_v1.0.0.zip
+5df8ec25c19bf541c32e6cc1468aae5b0eff36a478ca2ee53bb3acad79182dac  install_rhythm_recommended.ps1
